@@ -1,0 +1,44 @@
+# ============================================================================
+# .gitignore for Book Management Module
+# Prevents build artifacts from being committed to Git
+# ============================================================================
+
+# Executable files
+*.exe
+*.out
+booktest
+booktest.exe
+
+# Object files
+*.o
+*.obj
+BookBST.o
+BookTest.o
+
+# VS Code settings (optional - team may want to share these)
+# .vscode/
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# IDE files
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+
+# ============================================================================
+# Only source code (.h, .cpp, .md, Makefile) will be committed
+# ============================================================================
