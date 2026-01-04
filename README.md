@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📚 Book Management Module (BST Core)
 
 **Developer:** Talha Khan  
@@ -412,3 +413,7 @@ For questions or issues:
 *Module: Book Management (BST Core)*  
 *Developer: Talha Khan*  
 *Status: Production Ready* ✅
+=======
+# Library-Managment-System
+Data Structures Final lab Project 
+>>>>>>> 38d37cf35255d9cf3441d88c19e993736c6a4a6d

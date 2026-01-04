@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ============================================================================
 # .gitignore for Book Management Module
 # Prevents build artifacts from being committed to Git
@@ -42,3 +43,46 @@ Desktop.ini
 # ============================================================================
 # Only source code (.h, .cpp, .md, Makefile) will be committed
 # ============================================================================
+=======
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Linker files
+*.ilk
+
+# Debugger Files
+*.pdb
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# debug information files
+*.dwo
+>>>>>>> 38d37cf35255d9cf3441d88c19e993736c6a4a6d
